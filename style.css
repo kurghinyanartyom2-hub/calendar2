@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+}
+.year{
+    
+    padding: 5px;
+    margin: 5px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.month{
+    width: 300px;
+    margin: 5px;
+    border: 1px solid rgb(137, 2, 76);
+    padding: 5px;
+    border-radius: 5px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.day{
+    width: 30px;
+    padding: 5px 0;
+    margin: 5px;
+    text-align: center;
+    border: 1px solid rgb(137, 2, 76);
+    border-radius: 5px;
+}
+h1{
+    text-align: center;
+    width: 100%;
+}
